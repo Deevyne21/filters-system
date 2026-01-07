@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Base styles */
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50;
+  margin: 0;
+}
+
+/* Headings */
+h1,
+h2,
+h3 {
+  font-family: "inter";
+}
+
+/* Small helper */
+.card {
+  @apply bg-white rounded-xl shadow p-4;
+}
